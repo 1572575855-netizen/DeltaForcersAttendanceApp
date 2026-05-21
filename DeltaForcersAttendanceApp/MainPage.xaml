@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DeltaForcersAttendanceApp.MainPage"
+             Title="Home"
+             BackgroundImageSource="weltec.jpg">  
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Frame CornerRadius="16" Padding="20" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="DeltaForcers Attendance" 
+                           FontSize="26" 
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           TextColor="#1E3A8A"/>
+                    <Label Text="Welcome back! Please select an option" 
+                           FontSize="16"
+                           HorizontalOptions="Center"
+                           TextColor="#64748B"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="16" Padding="20" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Image Source="checkin_icon.png" WidthRequest="50" HeightRequest="50" HorizontalOptions="Center"/>
+                    <Button Text="Check In" 
+                            BackgroundColor="#2563EB"
+                            TextColor="White"
+                            FontSize="18"
+                            CornerRadius="12"
+                            HeightRequest="50"
+                            Clicked="GoToCheckIn"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="16" Padding="20" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+                    <Image Source="history_icon.png" WidthRequest="50" HeightRequest="50" HorizontalOptions="Center"/>
+                    <Button Text="View History" 
+                            BackgroundColor="#059669"
+                            TextColor="White"
+                            FontSize="18"
+                            CornerRadius="12"
+                            HeightRequest="50"
+                            Clicked="GoToHistory"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="16" Padding="20" BackgroundColor="White" HasShadow="True">
+                <HorizontalStackLayout Spacing="15">
+                    <ImageButton Source="gps_icon.png" 
+                                  WidthRequest="40"
+                                  HeightRequest="40"/>
+                    <VerticalStackLayout Spacing="5">
+                        <Label Text="GPS Status" FontSize="16" TextColor="#334155"/>
+                        <Label Text="Waiting for location..." 
+                               FontSize="16"
+                               TextColor="#64748B"/>
+                    </VerticalStackLayout>
+                </HorizontalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

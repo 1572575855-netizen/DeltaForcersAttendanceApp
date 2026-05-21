@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DeltaForcersAttendanceApp.LoginPage"
+             Title="Login">
+
+    <Grid>
+        
+        <Image 
+            Source="weltec.jpg" 
+            Aspect="AspectFill"
+            Opacity="0.4" />
+
+        
+        <ScrollView>
+            <VerticalStackLayout Padding="30" Spacing="20">
+
+                <Frame CornerRadius="16" Padding="20" BackgroundColor="SkyBlue" HasShadow="True">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="DeltaForcers Attendance" 
+                               FontSize="24" 
+                               FontAttributes="Bold"
+                               HorizontalOptions="Center"
+                               TextColor="#1E3A8A"/>
+                        <Label Text="Student Login System" 
+                               FontSize="16"
+                               HorizontalOptions="Center"
+                               TextColor="#64748B"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Frame CornerRadius="12" Padding="5" BackgroundColor="#2C2C2C" HasShadow="True">
+                    <Entry x:Name="UsernameEntry"
+                           Placeholder="Student ID / Username（123456）" 
+                           FontSize="18"
+                           Margin="5"/>
+                </Frame>
+
+                <Frame CornerRadius="12" Padding="5" BackgroundColor="#2C2C2C" HasShadow="True">
+                    <Entry x:Name="PasswordEntry"
+                           Placeholder="Password（123456）" 
+                           IsPassword="True"
+                           FontSize="18"
+                           Margin="5"/>
+                </Frame>
+
+                <Button Text="Login" 
+                        BackgroundColor="#2563EB"
+                        TextColor="White"
+                        FontSize="18"
+                        CornerRadius="12"
+                        HeightRequest="50"
+                        Clicked="LoginButton_Clicked"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+</ContentPage>

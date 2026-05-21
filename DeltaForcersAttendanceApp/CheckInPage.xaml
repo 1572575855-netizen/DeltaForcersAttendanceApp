@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DeltaForcersAttendanceApp.CheckInPage"
+             Title="Check In"
+             BackgroundColor="#F0F4F8">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <!-- 课程信息卡片 -->
+            <Frame CornerRadius="16" Padding="20" BackgroundColor="White" HasShadow="True">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Current Course" 
+                           FontSize="16"
+                           TextColor="#64748B"
+                           HorizontalOptions="Center"/>
+                    <Label Text="SD6501 .NET MAUI Development" 
+                           FontSize="22" 
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           TextColor="#1E3A8A"/>
+                    <Label Text="Room: A102" 
+                           FontSize="16"
+                           HorizontalOptions="Center"
+                           TextColor="#64748B"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- 位置信息卡片 -->
+            <Frame CornerRadius="16" Padding="20" BackgroundColor="#EFF6FF" HasShadow="False">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Current Location" FontSize="16" TextColor="#1E40AF" HorizontalOptions="Center"/>
+                    <Label x:Name="LocationLabel" Text="Lat 34.106, Lng 108.880" 
+                           FontSize="16"
+                           TextColor="#1E3A8A"
+                           HorizontalOptions="Center"/>
+                    <Label Text="Within Classroom Range" 
+                           FontSize="16"
+                           TextColor="#16A34A"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- 地图照片卡片 -->
+            <Frame CornerRadius="16" Padding="0" BackgroundColor="White" HasShadow="True">
+                <Image 
+                    Source="map.png" 
+                    HeightRequest="200"
+                    Aspect="AspectFill"/>
+            </Frame>
+
+            <!-- 签到按钮 -->
+            <Button Text="Confirm Check In" 
+                    BackgroundColor="#F59E0B"
+                    TextColor="White"
+                    FontSize="18"
+                    CornerRadius="12"
+                    HeightRequest="50"
+                    Clicked="OnCheckInClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
